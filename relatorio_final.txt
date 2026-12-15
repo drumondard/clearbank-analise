@@ -1,0 +1,35 @@
+===== RESUMO DA LIMPEZA =====
+Total de linhas lidas: 24
+Linhas válidas: 17
+Linhas inválidas: 7
+Período analisado: 2026-01-05 -> 2026-03-28 (82 dias entre a mais antiga e a mais recente)
+
+===== RELATÓRIO MENSAL =====
+Mês: 2026-01
+  Transações: 4
+  Total crédito: R$ 5.700,00
+  Total débito:  R$ 630,50
+  Saldo:         R$ 5.069,50
+  Média:         R$ 1.582,62
+  Maior valor:   R$ 3.500,00
+  Menor valor:   R$ 180,50
+Mês: 2026-02
+  Transações: 5
+  Total crédito: R$ 30.950,00
+  Total débito:  R$ 930,75
+  Saldo:         R$ 30.019,25
+  Média:         R$ 6.376,15
+  Maior valor:   R$ 15.000,00
+  Menor valor:   R$ 320,00
+Mês: 2026-03
+  Transações: 8
+  Total crédito: R$ 6.330,00
+  Total débito:  R$ 910,30
+  Saldo:         R$ 5.419,70
+  Média:         R$ 905,04
+  Maior valor:   R$ 3.500,00
+  Menor valor:   R$ 85,00
+
+===== TRANSAÇÕES SUSPEITAS =====
+ID: 5 | Cliente: CLI003 | Data: 2026-02-14 | Valor: R$ 15.000,00
+ID: 14 | Cliente: CLI005 | Data: 2026-02-22 | Valor: R$ 12.450,00
